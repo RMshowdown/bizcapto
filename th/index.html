@@ -27,7 +27,7 @@
     "image": "https://rmshowdown.github.io/bizcapto/img/og-image-th.png?v=3",
     "installUrl": "https://play.google.com/store/apps/details?id=com.rmshowdown.bizcapto",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "10 cards included. Unlimited cards with a one-time in-app purchase." },
-    "featureList": ["Business card scanner with on-device OCR", "Auto crop and auto capture", "Organize business cards into groups", "Search, star, call, email and share contacts", "Chat on LINE or WhatsApp from a card in one tap", "Find a company on the map from its card", "Export and import Excel (.xlsx)", "App lock with fingerprint, face or screen lock", "Works offline and in airplane mode, no account, no cloud"],
+    "featureList": ["Business card scanner with on-device OCR", "Auto crop and auto capture", "Scan multiple business cards in a row into one group", "Save a business card to phone contacts", "Organize business cards into groups", "Search, star, call, email and share contacts", "Chat on LINE or WhatsApp from a card in one tap", "Find a company on the map from its card", "Export and import Excel (.xlsx)", "App lock with fingerprint, face or screen lock", "Works offline and in airplane mode, no account, no cloud"],
     "publisher": { "@type": "Organization", "name": "RM Showdown", "email": "rmshowdown.dev@gmail.com" }
   }
   </script>
@@ -51,6 +51,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "ภาษาอังกฤษอ่านได้ดี ภาษาไทยอ่านได้แล้วแต่ยังอยู่ระหว่างปรับปรุง บางคำอาจผิด คุณจึงตรวจและแก้ได้ทุกใบก่อนบันทึก"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ให้มือถือขึ้นชื่อตอนมีสายเข้าได้ไหม",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ได้เลย เปิดนามบัตรแล้วกด \"บันทึกเบอร์ลงมือถือ\" เวลาคนนั้นโทรมา มือถือจะขึ้นชื่อให้ เลือกได้ว่าจะบันทึกใบไหน และแอปไม่ขอสิทธิ์อ่านรายชื่อของคุณ"
         }
       },
       {
@@ -243,6 +251,8 @@
           <p class="sub" data-i18n="feat.lead">ทำมาสำหรับคนที่เจอคนเยอะ เช่น งานขาย งานอีเวนต์ คลินิก และร้านค้า</p>
         </div>
         <ul class="feat-list">
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="11" rx="2"/><path d="M6 6h12M8 3h8"/></svg><h3 data-i18n="feat.stack.title">สแกนทั้งกองได้รวดเดียว</h3><p data-i18n="feat.stack.text">กลับจากงานแสดงสินค้า สแกนนามบัตรต่อกันได้เลย ทุกใบเข้ากลุ่มเดียวกันให้เอง</p></li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.8-5.5 6.5-5.5S16 16.5 16 20M18.5 8v6M15.5 11h6"/></svg><h3 data-i18n="feat.caller.title">รู้ว่าใครโทรมา</h3><p data-i18n="feat.caller.text">บันทึกเบอร์จากนามบัตรลงมือถือ เวลาเขาโทรมาจะเห็นชื่อ</p></li>
           <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><h3 data-i18n="feat.search.title">หาใครก็เจอในไม่กี่วินาที</h3><p data-i18n="feat.search.short">ค้นจากชื่อ ชื่อเล่น ตำแหน่ง บริษัท เบอร์โทร หรืออีเมล</p></li>
           <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 9v12M15 9v12"/></svg><h3 data-i18n="feat.excel.title">ข้อมูลของคุณ เปิดใน Excel ได้</h3><p data-i18n="feat.excel.text">ส่งออกนามบัตรทั้งหมดเป็นไฟล์ .xlsx และนำกลับเข้ามาได้ ใช้ย้ายไปมือถือเครื่องใหม่ได้ด้วย</p></li>
           <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><h3 data-i18n="feat.act.title">โทร อีเมล หรือทักแชตได้ทันที</h3><p data-i18n="feat.act.text">โทร ส่งอีเมล ทักแชต LINE หรือ WhatsApp ค้นหาชื่อใน LinkedIn หรือเปิดแผนที่หาบริษัท ได้จากหน้านามบัตรเลย</p></li>
@@ -286,6 +296,10 @@
           <details>
             <summary data-i18n="faq.1.q">อ่านนามบัตรภาษาอะไรได้บ้าง</summary>
             <p data-i18n="faq.1.a">ภาษาอังกฤษอ่านได้ดี ภาษาไทยอ่านได้แล้วแต่ยังอยู่ระหว่างปรับปรุง บางคำอาจผิด คุณจึงตรวจและแก้ได้ทุกใบก่อนบันทึก</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.8.q">ให้มือถือขึ้นชื่อตอนมีสายเข้าได้ไหม</summary>
+            <p data-i18n="faq.8.a">ได้เลย เปิดนามบัตรแล้วกด "บันทึกเบอร์ลงมือถือ" เวลาคนนั้นโทรมา มือถือจะขึ้นชื่อให้ เลือกได้ว่าจะบันทึกใบไหน และแอปไม่ขอสิทธิ์อ่านรายชื่อของคุณ</p>
           </details>
           <details>
             <summary data-i18n="faq.7.q">ล็อกแอปได้ไหม</summary>

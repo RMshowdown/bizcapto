@@ -26,7 +26,7 @@
     "image": "https://rmshowdown.github.io/bizcapto/img/og-image.png?v=3",
     "installUrl": "https://play.google.com/store/apps/details?id=com.rmshowdown.bizcapto",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "10 cards included. Unlimited cards with a one-time in-app purchase." },
-    "featureList": ["Business card scanner with on-device OCR", "Auto crop and auto capture", "Organize business cards into groups", "Search, star, call, email and share contacts", "Chat on LINE or WhatsApp from a card in one tap", "Find a company on the map from its card", "Export and import Excel (.xlsx)", "App lock with fingerprint, face or screen lock", "Works offline and in airplane mode, no account, no cloud"],
+    "featureList": ["Business card scanner with on-device OCR", "Auto crop and auto capture", "Scan multiple business cards in a row into one group", "Save a business card to phone contacts", "Organize business cards into groups", "Search, star, call, email and share contacts", "Chat on LINE or WhatsApp from a card in one tap", "Find a company on the map from its card", "Export and import Excel (.xlsx)", "App lock with fingerprint, face or screen lock", "Works offline and in airplane mode, no account, no cloud"],
     "publisher": { "@type": "Organization", "name": "RM Showdown", "email": "rmshowdown.dev@gmail.com" }
   }
   </script>
@@ -50,6 +50,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "It reads business cards (name cards) in the app's languages. English reads best. Other languages are still improving, so some words may come out wrong. That is why you review every card before saving."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can my phone show who is calling?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Open a card and tap \"Save to phone contacts\". Your phone then shows the name when that person calls. You choose which cards to save, and BizCapto never asks to read your contacts."
         }
       },
       {
@@ -242,6 +250,8 @@
           <p class="sub" data-i18n="feat.lead">Built for people who meet a lot of people: sales, events, clinics and shops.</p>
         </div>
         <ul class="feat-list">
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="11" rx="2"/><path d="M6 6h12M8 3h8"/></svg><h3 data-i18n="feat.stack.title">Scan a whole stack</h3><p data-i18n="feat.stack.text">Back from a trade show? Scan business cards one after another. They all go into one group.</p></li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.8-5.5 6.5-5.5S16 16.5 16 20M18.5 8v6M15.5 11h6"/></svg><h3 data-i18n="feat.caller.title">See who is calling</h3><p data-i18n="feat.caller.text">Save a card to your phone contacts, and the name shows when that person calls.</p></li>
           <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><h3 data-i18n="feat.search.title">Find anyone in seconds</h3><p data-i18n="feat.search.short">Search by name, nickname, job title, company, phone or email.</p></li>
           <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 9v12M15 9v12"/></svg><h3 data-i18n="feat.excel.title">Your data, in Excel</h3><p data-i18n="feat.excel.text">Export every card to .xlsx and import it back. That is also how you move to a new phone.</p></li>
           <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><h3 data-i18n="feat.act.title">Call, email or chat right away</h3><p data-i18n="feat.act.text">Call, email, chat on LINE or WhatsApp, look someone up on LinkedIn, or find their company on the map, straight from their card.</p></li>
@@ -285,6 +295,10 @@
           <details>
             <summary data-i18n="faq.1.q">Which languages can it read?</summary>
             <p data-i18n="faq.1.a">It reads business cards (name cards) in the app's languages. English reads best. Other languages are still improving, so some words may come out wrong. That is why you review every card before saving.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.8.q">Can my phone show who is calling?</summary>
+            <p data-i18n="faq.8.a">Yes. Open a card and tap "Save to phone contacts". Your phone then shows the name when that person calls. You choose which cards to save, and BizCapto never asks to read your contacts.</p>
           </details>
           <details>
             <summary data-i18n="faq.7.q">Can I lock the app?</summary>
