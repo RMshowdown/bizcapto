@@ -171,6 +171,10 @@ html:not(.thai-ok) .lang { display: none; }
 .amount { margin: .4rem 0 .6rem; font: 600 clamp(2.2rem, 5vw, 3.2rem)/1.15 var(--head); letter-spacing: -.02em; }
 .price-box .amount { color: var(--ink); }
 .price-box .paid .amount { color: #fff; }
+.price-box .paid .promo-tag { display: inline-block; margin: .2rem 0 .6rem; padding: .25rem .8rem; border-radius: 99px; background: #fbbf24; color: #1b1d26; font-weight: 600; }
+.promo-bar { display: block; padding: .6rem 1rem; background: var(--night); color: #fff; text-align: center; font-weight: 600; font-size: .95rem; text-decoration: none; }
+.promo-bar:hover { text-decoration: underline; }
+[data-promo][hidden] { display: none; }
 .price-box .badge { margin-top: 1.5rem; }
 
 /* ---------- ปิดท้าย ---------- */

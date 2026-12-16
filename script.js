@@ -1,3 +1,11 @@
+// โปรลดราคา: แสดงเฉพาะช่วงโปร แล้วหายเอง โปรครั้งหน้าแก้วันที่ตรงนี้กับข้อความ promo.* ใน index.html / th.js
+(function () {
+  var PROMO_END = Date.parse('2027-01-17T00:00:00+07:00');
+  if (Date.now() < PROMO_END) {
+    document.querySelectorAll('[data-promo]').forEach(function (el) { el.hidden = false; });
+  }
+})();
+
 // BizCapto website: ปุ่มภาษา แถบหัวเว็บ และปุ่มลองเปิดโหมดเครื่องบิน
 // หน้าอังกฤษ = index.html, หน้าไทย = th/index.html (สร้างจาก th.js ด้วย _tools/build_th.py)
 const LANG_KEY = 'bizcapto-lang';
