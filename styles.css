@@ -11,7 +11,7 @@
   --indigo: #4338ca;
   --amber: #fbbf24;
 
-  /* the app's own dark screen, sampled from img/screen-review.webp */
+  /* the app's own dark screen, sampled from its Check details screen */
   --app: #101118;
   --app-panel: #232834;
   --app-line: #7b8091;
@@ -330,11 +330,12 @@ a { color: inherit; text-underline-offset: .3em; }
 #how li { --num: calc(var(--rise) - var(--w) * var(--crop)); width: var(--w); counter-increment: step; }
 #how li:nth-child(1) { --w: 25.5cqw; --crop: 2.0828; }
 #how li:nth-child(2) { --w: 28.5cqw; --crop: 1.482; }
-#how li:nth-child(3) { --w: 42cqw; --crop: .805; --from: 91.2%; }
+#how li:nth-child(3) { --w: 42cqw; --crop: .805; --from: 47.5%; }
 
 /* In IBM Plex Sans Thai a figure is .698em tall; line-height .814 puts its foot exactly on the picture */
 #how li::before { content: counter(step); display: block; height: var(--num); margin-left: -.033em; color: var(--indigo); font-size: calc(var(--num) / .698); font-weight: 500; line-height: .814; }
 #how li:nth-child(2)::before { margin-left: -.055em; }
+#how li img { outline: 1px solid var(--hair); outline-offset: -1px; }
 #how img { position: relative; width: 100%; height: auto; aspect-ratio: 1 / var(--crop); object-fit: cover; object-position: 0 var(--from, 0); }
 #how h3 { padding-top: 1.25rem; font-size: clamp(1.25rem, 2.4cqw, 2rem); line-height: 1.15; letter-spacing: -.025em; }
 #how p { max-width: 24em; padding-top: .4rem; color: var(--ink-soft); font-size: clamp(.9375rem, 1.45cqw, 1.1875rem); line-height: 1.45; }

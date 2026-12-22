@@ -67,7 +67,7 @@ window.BIZCAPTO_TH = {
 
   'how.title': '<span>สแกนนามบัตรเป็นรายชื่อ</span> <span>ใน 3 ขั้นตอน</span>',
 
-  'screens.2.alt': 'หน้าตรวจข้อมูล (Check details) มีช่องข้อมูลติดต่อ และกลุ่มที่แนะนำให้เลือก',
+  'screens.2.alt': 'หน้าสแกน มีกรอบล้อมนามบัตร และข้อความ กำลังอ่านนามบัตร',
 
   'how.1.title': 'สแกนแล้วเช็ก',
   'how.1.text': '<span>เล็งกล้องไปที่นามบัตร</span> <span>แอปกรอกข้อมูลให้</span> <span>ตรงไหนอ่านผิด</span><span>ก็แก้ได้ก่อนบันทึก</span>',
@@ -77,7 +77,7 @@ window.BIZCAPTO_TH = {
   'how.2.title': '<span>บันทึกไว้</span> <span>หาเจอ</span>',
   'how.2.text': '<span>ค้นจากชื่อ บริษัท</span> <span>หรือเบอร์โทร</span>',
 
-  'screens.4.alt': 'แผ่นรายละเอียดการ์ด มีปุ่ม WhatsApp, LinkedIn, แผนที่ และแชร์ พร้อมเบอร์โทร อีเมล และปุ่มแก้ไขกับลบ',
+  'screens.4.alt': 'แผ่นรายละเอียดการ์ด มีปุ่ม LINE, WhatsApp, LinkedIn, แผนที่ ปฏิทิน และแชร์ พร้อมเบอร์โทร',
 
   'how.3.title': '<span>โทร แชต</span> <span>หรือแชร์</span>',
   'how.3.text': '<span>เปิดนามบัตร</span><span>แล้วกดปุ่มที่ต้องใช้ได้เลย</span>',
