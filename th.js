@@ -11,6 +11,7 @@ window.BIZCAPTO_TH = {
   'promo.bar': 'ฉลองปีใหม่ BizCapto Premium ลด 50% ถึง 17 ม.ค.',
 
   'nav.label': 'เมนูหลัก',
+  'nav.top': 'กลับขึ้นบน',
   'nav.offline': 'ออฟไลน์',
   'nav.how': 'วิธีใช้',
   'nav.features': 'ฟีเจอร์',
@@ -130,7 +131,7 @@ window.BIZCAPTO_TH = {
 
   'faq.title': '<span>คำถามที่</span><span>พบบ่อย</span>',
   'faq.2.q': 'ต้องต่อเน็ตไหม',
-  'faq.2.a': '<span>ไม่ต้อง</span> <span>ทั้งสแกน</span> <span>อ่าน</span> <span>และบันทึก</span><span>ทำในมือถือหมด</span> <span>มีแค่ปุ่ม LinkedIn</span> <span>ที่เปิดเบราว์เซอร์</span><span>ตอนคุณกด</span>',
+  'faq.2.a': '<span>ไม่ต้อง</span> <span>ทั้งสแกน</span> <span>อ่าน</span> <span>และบันทึก</span><span>ทำในมือถือหมด</span> <span>ส่วนปุ่มอย่าง LINE</span> <span>LinkedIn</span> <span>หรือแผนที่</span> <span>จะเปิดแอปอื่น</span><span>หรือเบราว์เซอร์</span><span>เฉพาะตอนที่คุณกด</span>',
   'faq.1.q': '<span>อ่านนามบัตร</span><span>ภาษาอะไรได้บ้าง</span>',
   'faq.1.a': '<span>ภาษาอังกฤษ</span><span>อ่านได้ดี</span> <span>ภาษาไทยก็อ่านได้</span><span>แต่ยังปรับปรุงอยู่</span> <span>บางคำอาจผิด</span> <span>เลยให้เช็ก</span><span>และแก้ได้ทุกใบ</span><span>ก่อนบันทึก</span>',
   'faq.8.q': '<span>ให้มือถือขึ้นชื่อ</span><span>ตอนมีสายเข้าได้ไหม</span>',

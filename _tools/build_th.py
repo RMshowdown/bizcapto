@@ -124,6 +124,9 @@ def main():
     # ป้าย Google Play ภาษาไทย (ไฟล์จริงจาก Google)
     t = t.replace('img/badge-google-play-en.png" width="564" height="168"', 'img/badge-google-play-th.png" width="646" height="192"')
 
+    # ภาพแอป: หน้าไทยใช้ภาพแอปภาษาไทย (ชื่อเดียวกันลงท้าย -th) ถ้ามีไฟล์แล้ว
+    t = re.sub(r'img/(screen-[\w-]+)\.webp', lambda m: f'img/{m[1]}-th.webp' if (ROOT / 'img' / f'{m[1]}-th.webp').exists() else m[0], t)
+
     # ลิงก์ไฟล์ในเว็บ: หน้าไทยอยู่ในโฟลเดอร์ th/ จึงต้องถอยขึ้น 1 ชั้น
     t = re.sub(r'(href|src)="(fonts/|styles\.css|script\.js|privacy\.html|img/)', r'\1="../\2', t)
     # ปุ่มภาษา
