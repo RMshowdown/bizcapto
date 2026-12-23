@@ -133,7 +133,7 @@ window.BIZCAPTO_TH = {
   'faq.2.q': 'ต้องต่อเน็ตไหม',
   'faq.2.a': '<span>ไม่ต้อง</span> <span>ทั้งสแกน</span> <span>อ่าน</span> <span>และบันทึก</span><span>ทำในมือถือหมด</span> <span>ส่วนปุ่มอย่าง LINE</span> <span>LinkedIn</span> <span>หรือแผนที่</span> <span>จะเปิดแอปอื่น</span><span>หรือเบราว์เซอร์</span><span>เฉพาะตอนที่คุณกด</span>',
   'faq.1.q': '<span>อ่านนามบัตร</span><span>ภาษาอะไรได้บ้าง</span>',
-  'faq.1.a': '<span>ภาษาอังกฤษ</span><span>อ่านได้ดี</span> <span>ภาษาไทยก็อ่านได้</span><span>แต่ยังปรับปรุงอยู่</span> <span>บางคำอาจผิด</span> <span>เลยให้เช็ก</span><span>และแก้ได้ทุกใบ</span><span>ก่อนบันทึก</span>',
+  'faq.1.a': '<span>อ่านนามบัตรได้</span><span>หลายภาษา</span> <span>ลองกับ</span><span>นามบัตรจริงแล้ว</span><span>ทั้งไทย</span> <span>อังกฤษ</span> <span>เยอรมัน</span> <span>ฝรั่งเศส</span> <span>และสเปน</span> <span>ภาษาอื่นที่ใช้</span><span>ตัวอักษรแบบเดียวกับ</span><span>ภาษาอังกฤษ</span><span>ก็อ่านได้</span> <span>ส่วนบัตรที่มีแต่</span><span>ภาษาจีน</span> <span>ญี่ปุ่น</span> <span>เกาหลี</span> <span>อาหรับ</span> <span>หรือรัสเซีย</span> <span>ยังอ่านไม่ได้</span> <span>บางคำอาจผิดบ้าง</span> <span>เช็กและแก้ได้</span><span>ก่อนบันทึก</span>',
   'faq.8.q': '<span>ให้มือถือขึ้นชื่อ</span><span>ตอนมีสายเข้าได้ไหม</span>',
   'faq.8.a': '<span>ได้เลย</span> <span>เปิดนามบัตร</span><span>แล้วกด</span> <span>"บันทึกเบอร์ลงมือถือ"</span> <span>เวลาคนนั้นโทรมา</span> <span>มือถือจะขึ้นชื่อให้</span> <span>เลือกได้ว่า</span><span>จะบันทึกใบไหน</span> <span>และแอปไม่ขอสิทธิ์</span><span>อ่านรายชื่อของคุณ</span>',
   'faq.7.q': 'ล็อกแอปได้ไหม',
