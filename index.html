@@ -21,12 +21,14 @@
     "description": "Scan business cards to contacts on your Android phone, even in airplane mode. No account, no cloud. Groups, LINE and WhatsApp chat, Excel export.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Android 7.0 or newer",
+    "softwareVersion": "3.4",
     "inLanguage": "en",
     "url": "https://rmshowdown.github.io/bizcapto/",
     "image": "https://rmshowdown.github.io/bizcapto/img/og-image.png?v=3",
+    "screenshot": ["https://rmshowdown.github.io/bizcapto/img/screen-scan.webp", "https://rmshowdown.github.io/bizcapto/img/screen-cards.webp", "https://rmshowdown.github.io/bizcapto/img/screen-card-sheet.webp"],
     "installUrl": "https://play.google.com/store/apps/details?id=com.rmshowdown.bizcapto",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "10 cards included. Unlimited cards with a one-time in-app purchase." },
-    "featureList": ["Business card scanner with on-device OCR", "Auto crop and auto capture", "Scan multiple business cards in a row into one group", "Save a business card to phone contacts", "Organize business cards into groups", "Search, star, call, email and share contacts", "Chat on LINE or WhatsApp from a card in one tap", "Find a company on the map from its card", "Export and import Excel (.xlsx)", "App lock with fingerprint, face or screen lock", "Works offline and in airplane mode, no account, no cloud"],
+    "featureList": ["Business card scanner with on-device OCR", "Auto crop and auto capture", "Scan multiple business cards in a row into one group", "Save a business card to phone contacts", "Business card box you can flip through", "See all business cards in one view", "Keep a photo of each business card", "Organize business cards into groups", "Search, star, call, email and share contacts", "Chat on LINE or WhatsApp from a card in one tap", "Find a company on the map from its card", "Export and import Excel (.xlsx), with or without card photos", "App lock with fingerprint, face or screen lock", "Works offline and in airplane mode, no account, no cloud"],
     "publisher": { "@type": "Organization", "name": "RM Showdown", "email": "rmshowdown.dev@gmail.com" }
   }
   </script>
@@ -97,7 +99,7 @@
         "name": "What happens if I change phones?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Export your cards to Excel on the old phone and import the file on the new one. There is no cloud copy, so keep that file safe."
+          "text": "Export your cards to Excel on the old phone and import the file on the new one. Choose \"With photos\" to bring the card photos along. There is no cloud copy, so keep that file safe."
         }
       }
     ]
@@ -119,7 +121,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C80F5'/%3E%3Cstop offset='1' stop-color='%234B4FD8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='118' fill='url(%23g)'/%3E%3Cg transform='translate(256 256) rotate(-10) scale(.98) translate(-256 -256)'%3E%3Cpath fill='%23fff' d='M323,112 H94 A42,42 0 0,0 52,154 V358 A42,42 0 0,0 94,400 H323 Z'/%3E%3Cpath fill='%23FBBF24' d='M322,112 H418 A42,42 0 0,1 460,154 V358 A42,42 0 0,1 418,400 H322 Z'/%3E%3Cpath fill='%233A3DB8' d='M366,212 H416 A18,18 0 0,1 416,248 H366 A18,18 0 0,1 366,212 Z'/%3E%3Cpath fill='%233A3DB8' d='M366,274 H386 A18,18 0 0,1 386,310 H366 A18,18 0 0,1 366,274 Z'/%3E%3Cg transform='translate(34 107) scale(3.02)'%3E%3Cpath fill='%233A3DB8' d='M21,25 L39,14.5 V86 H24 Q21,86 21,83 Z'/%3E%3Cpath fill='%233A3DB8' d='M76.751,51.857 A24,24 0 1,1 65.143,40.249 L59.226,52.937 A10,10 0 1,0 64.063,57.774 Z'/%3E%3Cpath fill='%23FBBF24' d='M61.5,21.5 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0 Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
   <!-- แก้ styles.css หรือ script.js แล้ว ให้เพิ่มเลข ?v= ด้วย คนที่เคยเข้าเว็บจะได้ไฟล์ใหม่ทันที -->
   <link rel="stylesheet" href="fonts/fonts.css">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script>
     // หน้าอังกฤษ (index.html) และหน้าไทย (th/index.html) เป็นคนละหน้า
     // ปุ่ม EN / ไทย โชว์เฉพาะเครื่องที่ตั้งภาษาไทยไว้ (หรือตอนอยู่หน้าไทย)
@@ -241,7 +243,7 @@
         <li data-i18n="priv.1">No account or sign-in</li>
         <li data-i18n="priv.2">No cloud sync and no analytics</li>
         <li data-i18n="priv.3">Asks for one permission: the camera</li>
-        <li data-i18n="priv.4">Photos taken in the app are deleted when you save the card or leave without saving</li>
+        <li data-i18n="priv.4">Card pictures stay inside the app and go when you delete the card</li>
         <li data-i18n="priv.5">Left out of Android's automatic cloud backup</li>
       </ul>
     </div>
@@ -257,12 +259,12 @@
             <p data-i18n="how.1.text">Point the camera at the card. The business card reader fills in the details, and you fix anything that looks off.</p>
           </li>
           <li>
-            <img src="img/screen-cards.webp" width="857" height="1785" loading="lazy" alt="The Cards screen with a search bar, group tiles for All, Starred and Clients, and business cards colored by group" data-i18n-alt="screens.1.alt">
+            <img src="img/screen-cards.webp" width="857" height="1785" loading="lazy" alt="The Cards screen as a card box: the RM Showdown business card in front, the other cards stacked behind it with their company names, and groups along the top" data-i18n-alt="screens.1.alt">
             <h3 data-i18n="how.2.title">Save and find</h3>
-            <p data-i18n="how.2.text">Search by name, company or phone number.</p>
+            <p data-i18n="how.2.text">The card photo is saved too. Flip through your card box, see all cards at once, or search by name, company or phone number.</p>
           </li>
           <li>
-            <img src="img/screen-card-sheet.webp" width="857" height="1785" loading="lazy" alt="The card details sheet with LINE, WhatsApp, LinkedIn, map, calendar and share buttons, and the phone number" data-i18n-alt="screens.4.alt">
+            <img src="img/screen-card-sheet.webp" width="857" height="1785" loading="lazy" alt="The back of a card, with LINE, WhatsApp, LinkedIn, map, calendar and share buttons, the phone number, the email and Save to phone contacts" data-i18n-alt="screens.4.alt">
             <h3 data-i18n="how.3.title">Call, chat or share</h3>
             <p data-i18n="how.3.text">Open the card and tap the button you need.</p>
           </li>
@@ -299,7 +301,7 @@
         <li class="piece excel">
           <div class="demo" aria-hidden="true"><span data-i18n="demo.14">Name</span><span data-i18n="demo.4">Company</span><span data-i18n="demo.15">Phone</span><span>RM Showdown</span><span>BizCapto</span><span>+1 555 0100</span><span data-i18n="demo.16">Client</span><span data-i18n="demo.17">Company A</span><span>+1 555 0101</span><span data-i18n="demo.18">Supplier</span><span data-i18n="demo.19">Company B</span><span>+1 555 0102</span></div>
           <h3 data-i18n="feat.excel.title">Export to Excel</h3>
-          <p data-i18n="feat.excel.text">Save every card in one .xlsx file and import it back. Use the same file to move to a new phone.</p>
+          <p data-i18n="feat.excel.text">Save every card in one .xlsx file, with card photos if you want them, and import it back. Use the same file to move to a new phone.</p>
         </li>
         <li class="piece act">
           <div class="demo" aria-hidden="true"><span data-i18n="demo.20">Good to meet you today!</span><span class="mine" data-i18n="demo.21">You too. Can I call you at 3?</span></div>
@@ -393,7 +395,7 @@
           </details>
           <details>
             <summary data-i18n="faq.6.q">What happens if I change phones?</summary>
-            <p data-i18n="faq.6.a">Export your cards to Excel on the old phone and import the file on the new one. There is no cloud copy, so keep that file safe.</p>
+            <p data-i18n="faq.6.a">Export your cards to Excel on the old phone and import the file on the new one. Choose "With photos" to bring the card photos along. There is no cloud copy, so keep that file safe.</p>
           </details>
         </div>
       </div>

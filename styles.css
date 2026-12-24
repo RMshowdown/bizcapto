@@ -329,8 +329,8 @@ a { color: inherit; text-underline-offset: .3em; }
 /* --w: picture width, --crop: height / width of the part shown, --num: height of the numeral */
 #how li { --num: calc(var(--rise) - var(--w) * var(--crop)); width: var(--w); counter-increment: step; }
 #how li:nth-child(1) { --w: 25.5cqw; --crop: 2.0828; }
-#how li:nth-child(2) { --w: 28.5cqw; --crop: 1.482; }
-#how li:nth-child(3) { --w: 42cqw; --crop: .805; --from: 47.5%; }
+#how li:nth-child(2) { --w: 28.5cqw; --crop: 1.59; }
+#how li:nth-child(3) { --w: 42cqw; --crop: .86; --from: 45.2%; }
 
 /* In IBM Plex Sans Thai a figure is .698em tall; line-height .814 puts its foot exactly on the picture */
 #how li::before { content: counter(step); display: block; height: var(--num); margin-left: -.033em; color: var(--indigo); font-size: calc(var(--num) / .698); font-weight: 500; line-height: .814; }

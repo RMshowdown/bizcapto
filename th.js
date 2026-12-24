@@ -62,7 +62,7 @@ window.BIZCAPTO_TH = {
   'priv.1': '<span>ไม่ต้องสมัคร</span> <span>ไม่ต้องล็อกอิน</span>',
   'priv.2': '<span>ไม่ซิงก์ขึ้นคลาวด์</span> <span>ไม่เก็บสถิติการใช้งาน</span>',
   'priv.3': '<span>ขอใช้แค่กล้องอย่างเดียว</span>',
-  'priv.4': '<span>รูปที่ถ่ายในแอปจะถูกลบ</span> <span>เมื่อกดบันทึก</span><span>หรือออกโดยไม่บันทึก</span>',
+  'priv.4': '<span>รูปนามบัตรเก็บไว้ในแอป</span> <span>ลบนามบัตร</span> <span>รูปก็ถูกลบด้วย</span>',
   'priv.5': '<span>Android จะไม่สำรองข้อมูลแอปนี้</span><span>ขึ้นคลาวด์เอง</span>',
 
   'how.title': '<span>สแกนนามบัตรเป็นรายชื่อ</span> <span>ใน 3 ขั้นตอน</span>',
@@ -72,12 +72,12 @@ window.BIZCAPTO_TH = {
   'how.1.title': 'สแกนแล้วเช็ก',
   'how.1.text': '<span>เล็งกล้องไปที่นามบัตร</span> <span>แอปกรอกข้อมูลให้</span> <span>ตรงไหนอ่านผิด</span><span>ก็แก้ได้ก่อนบันทึก</span>',
 
-  'screens.1.alt': 'หน้ารายการนามบัตร มีช่องค้นหา ช่องกลุ่ม ทั้งหมด ติดดาว และลูกค้า และนามบัตรเป็นสีตามกลุ่ม',
+  'screens.1.alt': 'หน้านามบัตรแบบกล่อง ใบหน้าสุดคือนามบัตร RM Showdown ใบอื่นเรียงอยู่ด้านหลัง เห็นชื่อบริษัท ด้านบนมีกลุ่มให้เลือก',
 
   'how.2.title': '<span>บันทึกไว้</span> <span>หาเจอ</span>',
-  'how.2.text': '<span>ค้นจากชื่อ บริษัท</span> <span>หรือเบอร์โทร</span>',
+  'how.2.text': '<span>เก็บรูปนามบัตรไว้ให้ด้วย</span> <span>จะพลิกดูทีละใบ</span> <span>ดูทั้งหมดในหน้าเดียว</span> <span>หรือค้นจากชื่อ</span> <span>บริษัท</span> <span>เบอร์โทรก็ได้</span>',
 
-  'screens.4.alt': 'แผ่นรายละเอียดการ์ด มีปุ่ม LINE, WhatsApp, LinkedIn, แผนที่ ปฏิทิน และแชร์ พร้อมเบอร์โทร',
+  'screens.4.alt': 'ด้านหลังนามบัตร มีปุ่ม LINE, WhatsApp, LinkedIn, แผนที่ ปฏิทิน และแชร์ พร้อมเบอร์โทร อีเมล และปุ่มบันทึกเบอร์ลงมือถือ',
 
   'how.3.title': '<span>โทร แชต</span> <span>หรือแชร์</span>',
   'how.3.text': '<span>เปิดนามบัตร</span><span>แล้วกดปุ่มที่ต้องใช้ได้เลย</span>',
@@ -104,7 +104,7 @@ window.BIZCAPTO_TH = {
   'demo.19': 'บริษัท B',
 
   'feat.excel.title': '<span>ส่งออกเป็น</span> Excel',
-  'feat.excel.text': '<span>ได้ไฟล์</span> .xlsx <span>ครบทุกใบ</span> <span>นำกลับเข้าแอปได้</span> <span>ย้ายมือถือ</span><span>ก็ใช้ไฟล์นี้</span>',
+  'feat.excel.text': '<span>ได้ไฟล์</span> .xlsx <span>ครบทุกใบ</span> <span>ใส่รูปนามบัตรด้วยก็ได้</span> <span>นำกลับเข้าแอปได้</span> <span>ย้ายมือถือ</span><span>ก็ใช้ไฟล์นี้</span>',
 
   'demo.20': 'ยินดีที่ได้รู้จักครับ',
   'demo.21': 'เช่นกันค่ะ บ่ายนี้โทรหาได้ไหมคะ',
@@ -145,7 +145,7 @@ window.BIZCAPTO_TH = {
   'faq.5.q': 'แอปมีภาษาอะไรบ้าง',
   'faq.5.a': '<span>แอปใช้ภาษา</span><span>ตามที่ตั้งไว้ในมือถือ</span> <span>ถ้าเป็น Android 13 ขึ้นไป</span> <span>เลือกภาษาของแอป</span><span>แยกได้ใน Settings</span> <span>ของมือถือ</span> <span>ตอนนี้มีภาษาอังกฤษ</span><span>และไทย</span> <span>และมีแผน</span><span>เพิ่มภาษาอื่น</span>',
   'faq.6.q': '<span>เปลี่ยนมือถือ</span><span>ต้องทำยังไง</span>',
-  'faq.6.a': '<span>ส่งออกเป็นไฟล์ Excel</span> <span>จากเครื่องเก่า</span> <span>แล้วนำเข้า</span><span>ในเครื่องใหม่</span> <span>แอปไม่มีสำเนา</span><span>บนคลาวด์</span> <span>ต้องเก็บไฟล์นั้น</span><span>ไว้ให้ดี</span>',
+  'faq.6.a': '<span>ส่งออกเป็นไฟล์ Excel</span> <span>จากเครื่องเก่า</span> <span>แล้วนำเข้า</span><span>ในเครื่องใหม่</span> <span>ถ้าอยากได้รูปนามบัตรไปด้วย</span> <span>เลือก "มีรูปด้วย"</span> <span>ตอนส่งออก</span> <span>แอปไม่มีสำเนา</span><span>บนคลาวด์</span> <span>ต้องเก็บไฟล์นั้น</span><span>ไว้ให้ดี</span>',
 
   'close.title': '<span>นามบัตรกองต่อไป</span> <span>อย่าทิ้งไว้ในลิ้นชัก</span>',
 
